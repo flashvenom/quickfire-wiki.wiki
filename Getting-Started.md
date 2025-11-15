@@ -1,3 +1,4 @@
+![Quickfire Gettinug Started](https://quickfireams.com/images/github/policies-short-2.png)
 # Getting-Started
 
 Use this guide when cloning the wiki into the `quickfire.wiki.git` repo or when onboarding a new machine. It mirrors the setup that `README.md` documents but adds the wiki-specific context.
