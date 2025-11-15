@@ -1,4 +1,4 @@
-# QuiWiki
+# QuWiki Fire
 
 Quickfire is an insurance AMS built for P&C teams, independent agencies, wholesalers, and brokers. It’s designed to seamlessly integrate third-party APIs, support customizable workflows, and provide agentic AI tools that streamline both renewals and new business. Quickfire delivers true desktop-grade speed on the blazing-fast Blazor framework—whether you deploy in the cloud for easy access or run it locally for maximum security and peace of mind.
 
