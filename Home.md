@@ -4,12 +4,6 @@ Quickfire is an insurance AMS built for P&C teams, independent agencies, wholesa
 
 ![Quickfire](https://quickfireams.com/images/github/home-small.png)
 
-## Why Quickfire
-- **Realtime 360° book management** – clients, renewals, forms, accounting, calls, mail, and documents share the same Blazor surface and state service
-- **OpenAI + Semantic Kernel copilot** – intent detection, SQL-backed insights, SmartPaste, Proposler data shaping, and navigation agents all share one stack
-- **Desktop & tray support** – MAUI shell, Windows tray controller, and gateway webhooks keep phones, Outlook, and DocuSign in sync
-- **Plugin lockbox** – API credentials, paylinks, carrier logins, and agent toggles live in the DB so ops can manage them without redeploys
-
 ## Jump In
 - [[Getting-Started]] – prerequisites, environment variables, and the quick `dotnet` loop
 - [[System-Architecture]] – solution layout, runtime modes, and how the desktop, gateway, and tray apps coordinate
