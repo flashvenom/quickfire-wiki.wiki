@@ -1,5 +1,3 @@
-# Release-Notes
-
 Release history mirrors the root `README.md` so the wiki stays current when it becomes the GitHub wiki repo. Dates use ISO format for easy linking.
 
 ## v1.0.1-alpha (2025-01-24)
