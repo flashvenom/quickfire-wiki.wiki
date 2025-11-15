@@ -2,7 +2,7 @@
 
 Quickfire is an insurance AMS built for P&C teams and independent agencies, wholesalers and brokers. The focus is on seamlessly integrating third party APIs, customizable workflows and agentic AI tools around the renewal and new business process. It delivers true desktop-grade speed on the screaming fast Blazor framework, wether it be the ease-of-access with cloud hostinug like Azure, or the security and peace of mind of running everything on your local intranet.
 
-![Quickfire](https://quickfireams.com/home-small.png)
+![Quickfire](https://quickfireams.com/images/github/home-small.png)
 
 ## Why Quickfire
 - **Realtime 360° book management** – clients, renewals, forms, accounting, calls, mail, and documents share the same Blazor surface and state service
